@@ -20,10 +20,10 @@ My work sits at the intersection of **DevOps, backend engineering, and applied m
 
 | Domain | Technologies |
 | :--- | :--- |
-| **DevOps & Cloud** | <img src="./assets/devops-cloud.png" alt="Kubernetes, Docker, GitLab CI/CD, GitHub Actions, NGINX, Prometheus, Grafana, EFK Stack, Azure" height="42" /> |
-| **Systems & Networking** | <img src="./assets/systems-networking.png" alt="Linux, Cisco CCNP (ENCOR), SSL/TLS & PKI, Self-Hosting & RBAC" height="46" /> |
-| **Applied AI & ML** | <img src="./assets/applied-ai-ml.png" alt="PyTorch, YOLOv8, OpenCV, OpenVINO, Gemini API, Retell + Twilio SIP" height="42" /> |
-| **Backend & Full-Stack** | <img src="./assets/backend-fullstack.png" alt="Python, TypeScript, Java, Spring Boot, FastAPI, Next.js, React, Node.js, PostgreSQL, Prisma" height="36" /> |
+| **DevOps & Cloud** | <img src="./devops-cloud.png" alt="Kubernetes, Docker, GitLab CI/CD, GitHub Actions, NGINX, Prometheus, Grafana, EFK Stack, Azure" height="42" /> |
+| **Systems & Networking** | <img src="./systems-networking.png" alt="Linux, Cisco CCNP (ENCOR), SSL/TLS & PKI, Self-Hosting & RBAC" height="46" /> |
+| **Applied AI & ML** | <img src="./applied-ai-ml.png" alt="PyTorch, YOLOv8, OpenCV, OpenVINO, Gemini API, Retell + Twilio SIP" height="42" /> |
+| **Backend & Full-Stack** | <img src="./backend-fullstack.png" alt="Python, TypeScript, Java, Spring Boot, FastAPI, Next.js, React, Node.js, PostgreSQL, Prisma" height="36" /> |
 
 ## Featured Projects
 
